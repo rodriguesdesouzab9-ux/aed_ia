@@ -55,9 +55,7 @@ Como a grade só existe dentro do quadrado, a parte dos círculos que sai da reg
 
 O fitness combina cobertura e número de antenas, ambos normalizados entre 0 e 1:
 
-```latex
-f = w_{cob}\,\frac{A_{cob}}{A_{reg}} \;-\; \lambda\,\frac{n_{ativas}}{n_{max}}
-```
+f = Wcob ( Acob/Areg ) - λ ( n ativas/n max )
 
 Com `w_cob = 1`, `λ = 0,10` e `n_max = 5`, cada antena ativa custa λ/n\_max = 0,02, isto é, 2 % da região (4 km² dos 200 km²). Justificativa das escolhas:
 
